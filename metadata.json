@@ -1,0 +1,6 @@
+{
+  "name": "FindIt AI",
+  "description": "AI-powered Lost & Found recovery platform matching lost and found belongings using photographs, descriptions, dates, and locations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
